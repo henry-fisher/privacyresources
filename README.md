@@ -66,6 +66,7 @@ ____
 - [arkenfox wiki](https://github.com/arkenfox/user.js/wiki) *(Keywords: Resources & Tools, Browser, Firefox, Hardening)* | **My Notes: The arkenfox user guide goes through exactly how to harden Firefox.**
 - [BrowserLeaks - Show you what kind of personal identity data can be leaked](https://browserleaks.com/) *(Keywords: Resources & Tools, Browser Tools, Fingerprinting, Javascript, Unique)*
 - [PrivacyTests.org - Open-source tests of web browser privacy](https://privacytests.org/) *(Keywords: Resources & Tools, Browser Tools, Browser Comparision, Browser Tests, Fingerprinting)*
+- [WeThePurple Browser Privacy Check - Inspect browser-exposed signals](https://wethepurple.org/browser-privacy-check) *(Keywords: Resources & Tools, Browser Tools, Fingerprinting, Language, Time Zone, Screen Dimensions)*
 
 #### Cryptocurrency
 - [KYC? Not me!](https://kycnot.me/) *(Keywords: Resources & Tools, Cryptocurrency, KYC, Identity)* | **My Notes: Some of the services here "don't work" for US users. If only a certain tool with the acronym V P N existed ;)**
